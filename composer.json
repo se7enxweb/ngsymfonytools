@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ngsymfonytools",
     "description": "7x Netgen Symfony Tools is an eZ Publish 4 extension that provides a way to include Twig templates, as well as running Symfony sub-requests, directly from the eZ Publish legacy templates.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -14,12 +14,13 @@
         }
     ],
     "require": {
-        "ezsystems/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "replace": {
         "netgen/ngsymfonytools": "*"
     },
     "extra": {
+        "exponential-extension-name": "ngsymfonytools",
         "ezpublish-legacy-extension-name": "ngsymfonytools"
     }
 }
