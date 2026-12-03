@@ -20,6 +20,7 @@
         "netgen/ngsymfonytools": "*"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "exponential-extension-name": "ngsymfonytools",
         "ezpublish-legacy-extension-name": "ngsymfonytools"
     }
